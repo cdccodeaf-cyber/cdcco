@@ -1052,7 +1052,7 @@
     <!-- Main Navigation Header -->
     <header id="main-header">
         <div class="container nav-container">
-            <a href="#" class="logo-box">
+            <a href="index.html" class="logo-box">
                 <img src="https://i.postimg.cc/bJHrZZ3R/loko-ch-xs-n-ange-n.png" alt="โลโก้ชมรมคนหูหนวกจังหวัดฉะเชิงเทรา" onerror="this.src='https://placehold.co/120x120/0033a0/ffffff?text=Deaf+Club'">
                 <div class="logo-text">
                     <h1>ชมรมคนหูหนวกจังหวัดฉะเชิงเทรา</h1>
@@ -1281,15 +1281,6 @@
                 }
             });
         });
-
-        const button = document.querySelector('.btn');
-          button.addEventListener('click',(e)=>{
-            e.preventDefault();
-            button.classList.add('btn--clicked');
-            document.querySelectorAll('span').forEach((element)=>{element.classList.add('expanded')})
-
-    setTimeout(()=>{button.classList.remove("btn--clicked")},3500);
-     setTimeout(()=>{document.querySelectorAll('span').forEach((element)=>{element.classList.remove('expanded')})},1700)});
         
         // Close Mobile Drawer when clicking sub-links
         document.querySelectorAll('.dropdown-menu a, .btn-register-nav').forEach(link => {
